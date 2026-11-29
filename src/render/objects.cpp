@@ -13,6 +13,19 @@ public:
 	}
 }; ShaderFactory shaderFactory;
 
+class File {
+
+};
+
+class FileLoader {
+	inline static std::map<std::string, File> fileIndex;
+public:
+	static void access()
+	{
+
+	}
+};
+
 class Billboard {
 	inline static unsigned int shaderID = 0;
 	inline static Instancer<glm::vec3>* billboardInstancer = nullptr;
