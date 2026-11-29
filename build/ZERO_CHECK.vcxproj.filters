@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Elena\OneDrive - University of Vermont\Documents\Programming\The Sun Is Hiding Behind The Moon\build\CMakeFiles\a884152aca3f34b234fc7785467f75e3\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{31EC55BB-D60C-3FAC-A5ED-96EC318516D0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

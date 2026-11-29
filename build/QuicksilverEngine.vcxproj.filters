@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Elena\OneDrive - University of Vermont\Documents\Programming\The Sun Is Hiding Behind The Moon\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Elena\OneDrive - University of Vermont\Documents\Programming\The Sun Is Hiding Behind The Moon\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{6577374B-6A18-36F2-8492-C206DB81A361}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
