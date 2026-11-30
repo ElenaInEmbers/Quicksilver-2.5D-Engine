@@ -1,4 +1,5 @@
 C:/Users/Elena/OneDrive - University of Vermont/Documents/Programming/The Sun Is Hiding Behind The Moon/build/CMakeFiles/QuicksilverEngine.dir
+C:/Users/Elena/OneDrive - University of Vermont/Documents/Programming/The Sun Is Hiding Behind The Moon/build/CMakeFiles/ImageStitcher.dir
 C:/Users/Elena/OneDrive - University of Vermont/Documents/Programming/The Sun Is Hiding Behind The Moon/build/CMakeFiles/GLAD.dir
 C:/Users/Elena/OneDrive - University of Vermont/Documents/Programming/The Sun Is Hiding Behind The Moon/build/CMakeFiles/ALL_BUILD.dir
 C:/Users/Elena/OneDrive - University of Vermont/Documents/Programming/The Sun Is Hiding Behind The Moon/build/CMakeFiles/ZERO_CHECK.dir

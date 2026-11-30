@@ -9,6 +9,7 @@
 	</Configurations>
 	<Project Path="ALL_BUILD.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="2b3bc711-ef21-3f32-a3b6-1160520234cd" DefaultStartup="true">
 		<BuildDependency Project="GLAD.vcxproj"/>
+		<BuildDependency Project="ImageStitcher.vcxproj"/>
 		<BuildDependency Project="QuicksilverEngine.vcxproj"/>
 		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
 		<Build Solution="Debug|*" Project="false"/>
@@ -17,6 +18,9 @@
 		<Build Solution="RelWithDebInfo|*" Project="false"/>
 	</Project>
 	<Project Path="GLAD.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="0e191195-2534-37cb-9cbe-c50fa326e516">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="ImageStitcher.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="6b2c3ea6-8cee-3093-8c27-d0d51497c2ab">
 		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
 	</Project>
 	<Project Path="QuicksilverEngine.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="cad57986-afaf-3338-a6c6-b68bc92312b7">

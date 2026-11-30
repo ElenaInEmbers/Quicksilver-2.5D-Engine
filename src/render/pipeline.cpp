@@ -141,7 +141,10 @@ public:
 		glGetShaderiv(fragmentShaderID, GL_COMPILE_STATUS, &status);
 		if (!status)
 		{
+			char infoLog[512];
+			glGetShaderInfoLog(fragmentShaderID, 512, NULL, infoLog);
 			std::cout << "Warning! Fallback fragment shader compilation failed!";
+			std::cout << infoLog << std::endl;
 		}
 	}
 	FragmentShader(const char* source)
@@ -154,7 +157,10 @@ public:
 		glGetShaderiv(fragmentShaderID, GL_COMPILE_STATUS, &status);
 		if (!status)
 		{
+			char infoLog[512];
+			glGetShaderInfoLog(fragmentShaderID, 512, NULL, infoLog);
 			std::cout << "Warning! Fragment shader compilation failed!";
+			std::cout << infoLog << std::endl;
 		}
 	}
 	FragmentShader(std::string name)
@@ -173,7 +179,10 @@ public:
 		glGetShaderiv(fragmentShaderID, GL_COMPILE_STATUS, &status);
 		if (!status)
 		{
+			char infoLog[512];
+			glGetShaderInfoLog(fragmentShaderID, 512, NULL, infoLog);
 			std::cout << "Warning! Fragment shader compilation failed!";
+			std::cout << infoLog << std::endl;
 		}
 	}
 	// compiling dynamic shaders should FALLBACK to FALLBACK shader. call basic constructor in overloaded one
@@ -246,9 +255,12 @@ public:
 		unsigned char* data = stbi_load(std::string(ASSETS_FOLDER + std::string("image/") + name).c_str(), &width, &height, &channels, 0);
 		glGenTextures(1, &texture);
 		glBindTexture(GL_TEXTURE_2D, texture);
+		// glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
+		// glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
 		GLenum format = (channels == 4) ? GL_RGBA : GL_RGB;
 		glTexImage2D(GL_TEXTURE_2D, 0, format, width, height, 0, format, GL_UNSIGNED_BYTE, data);
 		glGenerateMipmap(GL_TEXTURE_2D);
+		
 		stbi_image_free(data);
 	}
 	void bind()
@@ -377,7 +389,7 @@ public:
 	glm::vec3 rotation = glm::vec3(10.0f, 0.0f, 0.0f);
 	glm::mat4 rotationMatrix = glm::mat4(1.0f);
 	glm::mat4 view = glm::mat4(1.0f);
-	glm::mat4 perspective = glm::perspective(glm::radians(90.0f), 800.0f / 600.0f, 0.1f, 100.0f);
+	glm::mat4 perspective = glm::perspective(glm::radians(50.0f), 800.0f / 600.0f, 0.1f, 100.0f);
 	Camera()
 	{
 		updateView();
@@ -554,3 +566,16 @@ public:
 		}
 	}
 };
+
+class ShaderFactory {
+public:
+	std::map<std::string, Shader> shaders;
+	unsigned int getShader(std::string name)
+	{
+		if (shaders.find(name) == shaders.end())
+		{
+			shaders[name] = Shader(name);
+		}
+		return shaders[name].shaderID;
+	}				
+} shaderFactory;

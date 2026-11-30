@@ -72,7 +72,7 @@ int main()
     // Shader Shader;
     // Object rectangle(&Shader, &VAO);
     glActiveTexture(GL_TEXTURE0);
-    Texture teapot("teapot.png");
+    Texture teapot("teapotNormals atlas.png");
     Billboard first(glm::vec3(0, 10, 0));
     Billboard second(glm::vec3(0, 0, 0));
     Billboard third(glm::vec3(0, 0, 5));
